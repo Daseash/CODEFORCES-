@@ -1,22 +1,17 @@
-#include <iostream>
-#include <string>
-#include <cctype>
- 
+#include <bits/stdc++.h>
 using namespace std;
  
 int main() {
-    // Optimize standard I/O operations for speed
-    ios_base::sync_with_stdio(false);
-    cin.tie(NULL);
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
  
     string s;
     cin >> s;
  
-    // Convert the first character to uppercase in-place
-    s[0] = toupper(s[0]);
+    if (!s.empty())
+        s[0] = toupper(s[0]);
  
-    cout << s << "
-";
- 
+    cout << s << '
+';
     return 0;
 }
