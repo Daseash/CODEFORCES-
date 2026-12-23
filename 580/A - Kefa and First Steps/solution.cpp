@@ -1,36 +1,29 @@
-#include <iostream>
-#include <vector>
-#include <algorithm>
- 
+#include <bits/stdc++.h>
 using namespace std;
  
 int main() {
-    // Fast I/O for speed
-    ios_base::sync_with_stdio(false);
-    cin.tie(NULL);
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
  
     int n;
-    if (!(cin >> n)) return 0;
+    cin >> n;
  
-    vector<int> a(n);
-    for (int i = 0; i < n; i++) {
-        cin >> a[i];
-    }
+    vector<long long> a(n);
+    for (long long &x : a) cin >> x;
  
-    int max_len = 1;
-    int current_len = 1;
+    int best = 1, cur = 1;
  
-    for (int i = 1; i < n; i++) {
+    for (int i = 1; i < n; ++i) {
         if (a[i] >= a[i - 1]) {
-            current_len++;
+            ++cur;
         } else {
-            current_len = 1; // Reset when sequence breaks
+            cur = 1;
         }
-        max_len = max(max_len, current_len);
+        best = max(best, cur);
     }
  
-    cout << max_len << "
-";
+    cout << best << '
+';
  
     return 0;
 }
