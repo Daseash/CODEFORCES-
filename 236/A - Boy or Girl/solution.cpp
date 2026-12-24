@@ -1,19 +1,16 @@
-#include <iostream>
-#include <string>
-#include <unordered_set>
- 
+#include <bits/stdc++.h>
 using namespace std;
  
 int main() {
-    ios_base::sync_with_stdio(false);
-    cin.tie(NULL);
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
  
-    string username;
-    cin >> username;
+    string s;
+    cin >> s;
  
-    unordered_set<char> unique_chars(username.begin(), username.end());
+    set<char> distinct(s.begin(), s.end());
  
-    if (unique_chars.size() % 2 == 0) {
+    if (distinct.size() % 2 == 0) {
         cout << "CHAT WITH HER!
 ";
     } else {
