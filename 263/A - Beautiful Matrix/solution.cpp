@@ -1,20 +1,23 @@
-#include <iostream>
-#include <cmath>
- 
+#include <bits/stdc++.h>
 using namespace std;
  
 int main() {
-    int val;
-    for (int r = 1; r <= 5; ++r) {
-        for (int c = 1; c <= 5; ++c) {
-            cin >> val;
-            if (val == 1) {
-                // Instantly found - print Manhattan distance to center (3,3)
-                cout << abs(r - 3) + abs(c - 3) << "
-";
-                return 0;
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+ 
+    int answer = 0;
+ 
+    for (int i = 0; i < 5; i++) {
+        for (int j = 0; j < 5; j++) {
+            int x;
+            cin >> x;
+            if (x == 1) {
+                answer = abs(i - 2) + abs(j - 2);
             }
         }
     }
+ 
+    cout << answer << '
+';
     return 0;
 }
