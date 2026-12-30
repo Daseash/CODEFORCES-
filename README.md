@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 19 | 11 |
+| 20 | 11 |
 
 ---
 
@@ -16,11 +16,11 @@
 - [brute force](#brute-force) (5)
 - [constructive algorithms](#constructive-algorithms) (1)
 - [dp](#dp) (1)
-- [greedy](#greedy) (7)
+- [greedy](#greedy) (8)
 - [implementation](#implementation) (9)
 - [math](#math) (6)
 - [number theory](#number-theory) (2)
-- [sortings](#sortings) (2)
+- [sortings](#sortings) (3)
 - [strings](#strings) (3)
 - [two pointers](#two-pointers) (1)
 
@@ -68,6 +68,7 @@
 | 1850D | [Balanced Round](https://codeforces.com/contest/1850/problem/D) | 900 | [C++17 (GCC 7-32)](https://github.com/Daseash/CODEFORCES-/blob/HEAD/1850/D%20-%20Balanced%20Round/solution.cpp) |
 | 1901A | [Line Trip](https://codeforces.com/contest/1901/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Daseash/CODEFORCES-/blob/HEAD/1901/A%20-%20Line%20Trip/solution.cpp) |
 | 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | Unrated | [C++20 (GCC 13-64)](https://github.com/Daseash/CODEFORCES-/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.cpp) |
+| 2292B | [Grapefruit Juice](https://codeforces.com/contest/2292/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/Daseash/CODEFORCES-/blob/HEAD/2292/B%20-%20Grapefruit%20Juice/solution.cpp) |
 
 ### implementation
 
@@ -107,6 +108,7 @@
 |---|---------|------------|----------|
 | 405A | [Gravity Flip](https://codeforces.com/contest/405/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/Daseash/CODEFORCES-/blob/HEAD/405/A%20-%20Gravity%20Flip/solution.cpp) |
 | 1850D | [Balanced Round](https://codeforces.com/contest/1850/problem/D) | 900 | [C++17 (GCC 7-32)](https://github.com/Daseash/CODEFORCES-/blob/HEAD/1850/D%20-%20Balanced%20Round/solution.cpp) |
+| 2292B | [Grapefruit Juice](https://codeforces.com/contest/2292/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/Daseash/CODEFORCES-/blob/HEAD/2292/B%20-%20Grapefruit%20Juice/solution.cpp) |
 
 ### strings
 
